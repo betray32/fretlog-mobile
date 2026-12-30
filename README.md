@@ -35,3 +35,7 @@ Then open <http://127.0.0.1:5190> to try it in a browser, without the native fea
 The app is built with [Capacitor 7](https://capacitorjs.com) and supports Android 6.0 and iOS 14 or newer. The [reference](docs/REFERENCE.md) covers the project layout, native builds and releases.
 
 Fretlog is not affiliated with any string maker. Brand names belong to their owners.
+
+## License
+
+Released under the [MIT License](LICENSE).
