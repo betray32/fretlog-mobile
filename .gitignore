@@ -1,0 +1,15 @@
+node_modules/
+www/vendor/
+# native build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.idea/
+ios/App/build/
+ios/App/Pods/
+ios/DerivedData/
+*.keystore
+*.jks
+.DS_Store
